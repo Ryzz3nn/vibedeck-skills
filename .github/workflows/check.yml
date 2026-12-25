@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 22
       - name: Tests
-        run: node --test scripts/
+        run: node --test "scripts/*.test.mjs"
       - name: Skills are valid and catalog.json is current
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}

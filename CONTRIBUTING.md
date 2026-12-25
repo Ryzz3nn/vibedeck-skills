@@ -5,7 +5,7 @@ Node 22 is the only requirement. There is nothing to install.
 ```
 node scripts/build-catalog.mjs          # validate and write catalog.json
 node scripts/build-catalog.mjs --check  # fail if catalog.json is stale
-node --test scripts/                    # test the tooling
+node --test "scripts/*.test.mjs"                    # test the tooling
 ```
 
 Only submit work you wrote yourself or have the right to publish, and name its licence in `skill.json`.
