@@ -12,7 +12,7 @@ import { isIPv6 } from 'node:net';
 import { join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-export const CATEGORIES = ['coding', 'git', 'testing', 'writing', 'design', 'data', 'devops', 'productivity', 'other'];
+export const CATEGORIES = ['coding', 'git', 'testing', 'writing', 'design', 'data', 'devops', 'productivity', 'gamedev', 'other'];
 export const AGENTS = ['claude', 'codex', 'grok'];
 export const MAX_FILES = 100;
 export const MAX_BYTES = 2 * 1024 * 1024;

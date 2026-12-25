@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T18:18:21.302Z",
+  "generatedAt": "2026-12-25T18:28:28.122Z",
   "skills": [
     {
       "id": "commit-message",
@@ -12,8 +12,8 @@
         "commit",
         "conventional-commits"
       ],
-      "version": "1.0.0",
-      "author": "Ryzz3nn",
+      "version": "1.0.1",
+      "author": "WoidZ",
       "license": "NOASSERTION",
       "agents": [
         "claude",
@@ -28,11 +28,129 @@
         },
         {
           "path": "skill.json",
-          "size": 330,
-          "sha256": "a050f708d1a47416bd12e1692914c2059a2927be92cb0e3bb41f68e0ec6e84f5"
+          "size": 328,
+          "sha256": "9ee3a646c05877d7df77f8b8b6f99fe1b622cdb2f25f733abe5b822682b317e3"
         }
       ],
-      "size": 1902
+      "size": 1900
+    },
+    {
+      "id": "fivem-nui",
+      "title": "FiveM NUI",
+      "summary": "Build FiveM NUI: manifest wiring, Lua and page messaging, focus handling, and the old-CEF CSS limits that fail silently.",
+      "category": "gamedev",
+      "tags": [
+        "fivem",
+        "nui",
+        "lua",
+        "cef",
+        "ui"
+      ],
+      "version": "1.0.0",
+      "author": "WoidZ",
+      "license": "NOASSERTION",
+      "agents": [
+        "claude",
+        "codex",
+        "grok"
+      ],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 3886,
+          "sha256": "87a6f77da81d97be30479e743f343c07d5c33a945ed4be199d71fa8594bc1ca4"
+        },
+        {
+          "path": "rules/cef-constraints.md",
+          "size": 3663,
+          "sha256": "262704029a433e8c43df0612910d95fc2994d06fd5bb7c7adb0d4bddbe485523"
+        },
+        {
+          "path": "rules/pitfalls.md",
+          "size": 3415,
+          "sha256": "d418c4888504487573b3087077a7a528213c8f55e524e2a41d49c357f56df6c8"
+        },
+        {
+          "path": "skill.json",
+          "size": 370,
+          "sha256": "752b6a9d61700a0d4ece4e56a525250625d4003b0d9f9216ee5f4b5b6eb16e72"
+        }
+      ],
+      "size": 11334
+    },
+    {
+      "id": "fivem-security",
+      "title": "FiveM security",
+      "summary": "Write and audit FiveM code against cheaters: server authority, net events, entity filtering, permissions, SQL and rate limits.",
+      "category": "gamedev",
+      "tags": [
+        "fivem",
+        "redm",
+        "lua",
+        "security",
+        "anti-cheat"
+      ],
+      "version": "1.0.0",
+      "author": "WoidZ",
+      "license": "NOASSERTION",
+      "agents": [
+        "claude",
+        "codex",
+        "grok"
+      ],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 4700,
+          "sha256": "ef2adc92a565753e989cc454fd8cc59f10c20a0eb7cbad9e303db2b6f1391eb2"
+        },
+        {
+          "path": "rules/audit-checklist.md",
+          "size": 4366,
+          "sha256": "84cb306ff523c4287967c4cc45a4af8b2fe4beafca40aa2f2a3899b1a178f67c"
+        },
+        {
+          "path": "rules/entities-game-events.md",
+          "size": 5935,
+          "sha256": "ef66c7875d482452064e94495a0247a483b655db98694e36affd597313704c25"
+        },
+        {
+          "path": "rules/events.md",
+          "size": 5526,
+          "sha256": "380f70fa30875373ac19c3cd6d86f3f8d1560042357e8c49534f2663ea41ffc5"
+        },
+        {
+          "path": "rules/nui-client-boundary.md",
+          "size": 3474,
+          "sha256": "9b20062bd767b377eb1a44907f74e59004c454615eea6ae9afa447eadb1b7f77"
+        },
+        {
+          "path": "rules/permissions-ace.md",
+          "size": 3498,
+          "sha256": "d956567de7cd7ccbd5813b2c35d7680826b6a70735f788bd908ce10286c67e88"
+        },
+        {
+          "path": "rules/rate-limits.md",
+          "size": 2986,
+          "sha256": "77c0c19eec7100784dca7ca8270e62ffff8a92331fba15152e389fb71d2833cb"
+        },
+        {
+          "path": "rules/sql-oxmysql.md",
+          "size": 3155,
+          "sha256": "18869a7773bbc44dbc6fc947024ab649cf6339deb2a4f2729c7de0333f05273c"
+        },
+        {
+          "path": "rules/state-bags.md",
+          "size": 3027,
+          "sha256": "df5b8d2d3963c17ef93629660b940e4f92f2a7bf4ec6f2abb7de5be4b2751829"
+        },
+        {
+          "path": "skill.json",
+          "size": 400,
+          "sha256": "970ce506b6e89842ecc43dc23c7ef74e688dffcd131c77178d74192570b77a6a"
+        }
+      ],
+      "size": 37067
     }
   ]
 }

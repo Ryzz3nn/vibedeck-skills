@@ -1,0 +1,11 @@
+{
+  "id": "fivem-security",
+  "title": "FiveM security",
+  "summary": "Write and audit FiveM code against cheaters: server authority, net events, entity filtering, permissions, SQL and rate limits.",
+  "category": "gamedev",
+  "tags": ["fivem", "redm", "lua", "security", "anti-cheat"],
+  "version": "1.0.0",
+  "author": "WoidZ",
+  "license": "NOASSERTION",
+  "agents": ["claude", "codex", "grok"]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fivem-nui",
+  "title": "FiveM NUI",
+  "summary": "Build FiveM NUI: manifest wiring, Lua and page messaging, focus handling, and the old-CEF CSS limits that fail silently.",
+  "category": "gamedev",
+  "tags": ["fivem", "nui", "lua", "cef", "ui"],
+  "version": "1.0.0",
+  "author": "WoidZ",
+  "license": "NOASSERTION",
+  "agents": ["claude", "codex", "grok"]
+}
