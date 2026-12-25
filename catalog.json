@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-25T18:18:21.302Z",
+  "skills": [
+    {
+      "id": "commit-message",
+      "title": "Commit message",
+      "summary": "Writes a clear conventional commit message for your staged changes.",
+      "category": "git",
+      "tags": [
+        "git",
+        "commit",
+        "conventional-commits"
+      ],
+      "version": "1.0.0",
+      "author": "Ryzz3nn",
+      "license": "NOASSERTION",
+      "agents": [
+        "claude",
+        "codex",
+        "grok"
+      ],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 1572,
+          "sha256": "bfd48279fdd7edd18cfdfab017e1ec17050814aa394d2dd39f0d8ffdaad6d45a"
+        },
+        {
+          "path": "skill.json",
+          "size": 330,
+          "sha256": "a050f708d1a47416bd12e1692914c2059a2927be92cb0e3bb41f68e0ec6e84f5"
+        }
+      ],
+      "size": 1902
+    }
+  ]
+}

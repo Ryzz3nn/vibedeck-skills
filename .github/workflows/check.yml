@@ -1,0 +1,32 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Tests
+        run: node --test scripts/
+      - name: Skills are valid and catalog.json is current
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        # Versions are compared against what was there before this push or pull request.
+        # A new branch or a force push has no usable "before", so fall back to the parent.
+        run: |
+          if ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            BASE=$(git rev-parse --verify -q HEAD^ || git rev-parse HEAD)
+          fi
+          node scripts/build-catalog.mjs --check --base "$BASE"

@@ -1,0 +1,11 @@
+{
+  "id": "commit-message",
+  "title": "Commit message",
+  "summary": "Writes a clear conventional commit message for your staged changes.",
+  "category": "git",
+  "tags": ["git", "commit", "conventional-commits"],
+  "version": "1.0.0",
+  "author": "Ryzz3nn",
+  "license": "NOASSERTION",
+  "agents": ["claude", "codex", "grok"]
+}

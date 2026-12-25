@@ -1,0 +1,6 @@
+# Text is stored and checked out with LF, so the bytes served match the hashes in catalog.json.
+* text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

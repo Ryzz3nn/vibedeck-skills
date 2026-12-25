@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "description": "Node 22 loads a directory argument as a module, so this makes `node --test scripts/` run the tests.",
+  "main": "build-catalog.test.mjs"
+}
