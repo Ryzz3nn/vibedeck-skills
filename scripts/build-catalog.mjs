@@ -18,7 +18,8 @@ export const MAX_FILES = 100;
 export const MAX_BYTES = 2 * 1024 * 1024;
 
 // Allow list: anything not named here is rejected, which keeps executables out.
-const TEXT_EXTENSIONS = ['md', 'txt', 'json', 'yaml', 'yml', 'toml', 'csv', 'tsv', 'svg'];
+// `lua` and `luau` are source templates a skill ships to be copied; nothing runs them on install.
+const TEXT_EXTENSIONS = ['md', 'txt', 'json', 'yaml', 'yml', 'toml', 'csv', 'tsv', 'svg', 'lua', 'luau'];
 const PLAIN_NAMES = ['LICENSE', 'NOTICE'];
 const startsWith = (bytes, signature) => bytes.subarray(0, signature.length).equals(Buffer.from(signature));
 const isJpeg = (bytes) => startsWith(bytes, [0xff, 0xd8, 0xff]);

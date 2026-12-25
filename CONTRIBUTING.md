@@ -20,7 +20,7 @@ Errors are printed as `file:line: [rule] message`.
 - `SKILL.md` starts with frontmatter that has `name` and `description`.
 - `skill.json` has the fields in [docs/FORMAT.md](docs/FORMAT.md) and no others.
 - At most 100 files and 2 MB per skill.
-- Allowed file types: `md`, `txt`, `json`, `yaml`, `yml`, `toml`, `csv`, `tsv`, `svg`, `png`, `jpg`, `jpeg`, `webp`, plus files named `LICENSE` or `NOTICE`. Extensions are lowercase. Scripts, executables and other binaries are rejected.
+- Allowed file types: `md`, `txt`, `json`, `yaml`, `yml`, `toml`, `csv`, `tsv`, `svg`, `lua`, `luau`, `png`, `jpg`, `jpeg`, `webp`, plus files named `LICENSE` or `NOTICE`. Extensions are lowercase. `lua` and `luau` are only for source templates that are copied, never run on install. Other scripts, executables and binaries are rejected.
 - SVG files may not contain scripts or event handlers.
 - Names use `A-Z`, `a-z`, `0-9`, `.`, `_` and `-`. No leading or trailing dot, no Windows reserved names, no two names that differ only by case.
 - No symlinks, submodules, executable bits or git-ignored files.

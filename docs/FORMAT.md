@@ -8,8 +8,11 @@ Everything is plain https, with no authentication:
 
 ```
 https://raw.githubusercontent.com/Ryzz3nn/vibedeck-skills/main/catalog.json
+https://raw.githubusercontent.com/Ryzz3nn/vibedeck-skills/main/catalog.json.sig
 https://raw.githubusercontent.com/Ryzz3nn/vibedeck-skills/main/skills/<id>/<path>
 ```
+
+`catalog.json.sig` is a minisign signature of `catalog.json`, base64 encoded, and `catalog.pub` is the public key. Embed the key in your app, check the signature over the exact bytes before parsing, and refuse a list that fails. Because the list holds the hash of every file, this covers the skills too. Also refuse a list with an older `generatedAt` than the one you have.
 
 The raw host caches for a few minutes, so a catalog and a file can briefly disagree. Verify every download against its `sha256`. On a mismatch, install nothing and try again later.
 

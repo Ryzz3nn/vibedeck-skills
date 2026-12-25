@@ -35,7 +35,7 @@ A skill installed by hand has no install marker, so the apps will not update or 
 
 3. Add `skill.json`. See [docs/FORMAT.md](docs/FORMAT.md) for every field.
 4. Run `node scripts/build-catalog.mjs`, then `node --test scripts/`.
-5. Commit the skill and `catalog.json` together.
+5. Commit the skill and `catalog.json` together. The owner signs the list (`catalog.json.sig`) before it goes to `main`, and the apps refuse a list without a valid signature.
 
 [CONTRIBUTING.md](CONTRIBUTING.md) lists the rules a skill must pass.
 

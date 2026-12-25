@@ -89,6 +89,18 @@ describe('a good skill', () => {
     const icon = result.catalog.skills[0].files.find((f) => f.path === 'assets/icon.png');
     assert.equal(icon.size, png.length, 'binary files are not line ending normalised');
   });
+
+  test('accepts lua and luau source templates as text', () => {
+    const root = fixture({
+      'skills/demo/templates/a.lua': 'return 1\r\n',
+      'skills/demo/templates/b.luau': '--!strict\r\nreturn 2\r\n',
+    });
+    const result = run({ root });
+    assert.deepEqual(result.errors, []);
+    const sizes = Object.fromEntries(result.catalog.skills[0].files.map((f) => [f.path, f.size]));
+    assert.equal(sizes['templates/a.lua'], 'return 1\n'.length, 'line endings are normalised');
+    assert.equal(sizes['templates/b.luau'], '--!strict\nreturn 2\n'.length);
+  });
 });
 
 describe('validation rules', () => {

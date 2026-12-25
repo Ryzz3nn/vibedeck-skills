@@ -30,3 +30,7 @@ jobs:
             BASE=$(git rev-parse --verify -q HEAD^ || git rev-parse HEAD)
           fi
           node scripts/build-catalog.mjs --check --base "$BASE"
+      # Only the owner can sign, so pull requests are not held to this.
+      - name: catalog.json is signed
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: node scripts/verify-catalog.mjs
